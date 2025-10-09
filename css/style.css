@@ -68,3 +68,10 @@ h2{
     border-style: solid;
     border-color:rgb(255, 234, 143);
 }
+iframe{
+    display: flex;
+    margin: auto;
+}
+#interlineado{
+    line-height: 35px;
+}
